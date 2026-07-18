@@ -1,0 +1,6 @@
+----- STOCK PORTFOLIO -----
+
+AAPL | Quantity: 100 | Price: $180 | Value: $18000
+TSLA | Quantity: 200 | Price: $250 | Value: $50000
+
+Total Portfolio Value = $68000
